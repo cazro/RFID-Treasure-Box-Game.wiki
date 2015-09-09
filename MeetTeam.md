@@ -1,0 +1,9 @@
+# The Team #
+
+| <p align='center'><b>Mug Shot</b> <table><thead><th> <p align='center'><b>The Person</b> </th><th> <p align='center'><b>Team Role</b> </th><th> <p align='center'><b>Contribution</b> </th></thead><tbody>
+<tr><td><img src='http://devmage-team6pack.googlecode.com/files/eric.jpg' width='90' height='100'></td><td> Eric King                           </td><td> Project Manager                    </td><td> Microcontroller Unit                  </td></tr>
+<tr><td><img src='http://devmage-team6pack.googlecode.com/files/jake.JPG' width='100' height='100'></td><td> Jake Howard                         </td><td> Lead Engineer                      </td><td> RFID                                  </td></tr>
+<tr><td><img src='http://devmage-team6pack.googlecode.com/files/blair2.JPG' width='100' height='100'></td><td> Blair Baldridge                     </td><td> Mediator                           </td><td> Visual                                </td></tr>
+<tr><td><img src='http://devmage-team6pack.googlecode.com/files/ben.JPG' width='100' height='100'></td><td>Ben Bruce                            </td><td> Technician                         </td><td> Power & Lock                          </td></tr>
+<tr><td><img src='http://devmage-team6pack.googlecode.com/files/cameron.JPG' height='100' width='100'></td><td>Cameron Carroll                      </td><td> Functional Specialist              </td><td> Audio                                 </td></tr>
+<tr><td><img src='http://devmage-team6pack.googlecode.com/files/rui.JPG' height='100' width='100'></td><td>Rui Ji                               </td><td> Scientist                          </td><td> Xbee, Case Design, & IR               </td></tr>
