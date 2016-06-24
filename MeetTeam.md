@@ -1,6 +1,6 @@
 # The Team #
 
-| <p align='center'><b>Mug Shot</b> <table><thead><th> <p align='center'><b>The Person</b> </th><th> <p align='center'><b>Team Role</b> </th><th> <p align='center'><b>Contribution</b> </th></thead><tbody>
+<table><thead><th><p align='center'><b>Mug Shot</b> </th><th> <p align='center'><b>The Person</b> </th><th> <p align='center'><b>Team Role</b> </th><th> <p align='center'><b>Contribution</b> </th></thead><tbody>
 <tr><td><img src='http://devmage-team6pack.googlecode.com/files/eric.jpg' width='90' height='100'></td><td> Eric King                           </td><td> Project Manager                    </td><td> Microcontroller Unit                  </td></tr>
 <tr><td><img src='http://devmage-team6pack.googlecode.com/files/jake.JPG' width='100' height='100'></td><td> Jake Howard                         </td><td> Lead Engineer                      </td><td> RFID                                  </td></tr>
 <tr><td><img src='http://devmage-team6pack.googlecode.com/files/blair2.JPG' width='100' height='100'></td><td> Blair Baldridge                     </td><td> Mediator                           </td><td> Visual                                </td></tr>
