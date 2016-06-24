@@ -1,6 +1,6 @@
 # NAVIGATOR #
   * [Introductions](Welcome.md)
-    * [Meet MAGE](MeetMAGE.md)
+    * [Meet MAGE](MeetMAGE)
     * [Meet the Project](MeetProject.md)
     * [Meet Team 6 Pack](MeetTeam.md)
     * [Meet the Schedule](MeetSchedule.md)
